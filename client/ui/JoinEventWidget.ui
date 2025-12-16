@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>JoinEventWidget</class>
+ <widget class="QWidget" name="JoinEventWidget">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>550</width>
+    <height>500</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Join Event</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QWidget#JoinEventWidget {
+    background-image: url(/Users/a1/Desktop/fon.png);
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Весь звичайний текст -> Berrys */
+QLabel {
+    color: white;
+    font-family: "Berrys Christmas PERSONAL USE O";
+    font-size: 20px;
+    background-color: transparent;
+}
+
+/* ЖОВТИЙ заголовок -> Amore */
+QLabel#label {
+    color: #FFD700;
+    font-family: "Amore Christmas";
+    font-size: 32px;
+    font-weight: bold;
+}
+
+/* Рядки з цифрами/лімітами: лишаємо Amore + жовтий */
+QLabel#labelPrice {
+    color: #FFD700;
+    font-size: 18px;
+    font-family: "Amore Christmas";
+}
+
+/* Поля вводу: ТЕКСТ який вводить користувач -> Berrys */
+QLineEdit, QTextEdit {
+    background-color: rgba(255, 255, 255, 200);
+    border: 2px solid #FFD700;
+    border-radius: 8px;
+    padding: 10px;
+    color: #000;
+    font-family: "Berrys Christmas PERSONAL USE O";
+    font-size: 18px;
+}
+
+/* Placeholder у QLineEdit: інший шрифт (Amore) + сірий колір */
+QLineEdit::placeholder {
+    color: rgba(80,80,80,180);
+    font-family: "Amore Christmas";
+}
+
+/* Placeholder колір для QTextEdit (шрифт тут QSS часто НЕ бере) */
+QTextEdit {
+    placeholder-text-color: rgba(80,80,80,180);
+}
+
+QLineEdit:focus, QTextEdit:focus {
+    border: 3px solid #FFA500;
+}
+
+QPushButton {
+    background-color: rgba(255, 215, 0, 220);
+    border: 3px solid #FFD700;
+    border-radius: 12px;
+    padding: 15px;
+    color: white;
+    font-family: "Berrys Christmas PERSONAL USE O";
+    font-size: 24px;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: rgba(255, 165, 0, 240);
+}
+
+QPushButton:pressed {
+    background-color: rgba(218, 165, 32, 255);
+}</string>
+  </property>
+
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <property name="spacing">
+    <number>20</number>
+   </property>
+   <property name="leftMargin">
+    <number>50</number>
+   </property>
+   <property name="topMargin">
+    <number>40</number>
+   </property>
+   <property name="rightMargin">
+    <number>50</number>
+   </property>
+   <property name="bottomMargin">
+    <number>40</number>
+   </property>
+
+   <item>
+    <widget class="QLabel" name="label">
+     <property name="font">
+      <font>
+       <family>Amore Christmas</family>
+       <pointsize>32</pointsize>
+       <bold>true</bold>
+      </font>
+     </property>
+     <property name="text">
+      <string>Join Secret Santa Event</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+   </item>
+
+   <item>
+    <widget class="QLabel" name="labelName">
+     <property name="text">
+      <string>Your Name:</string>
+     </property>
+    </widget>
+   </item>
+
+   <item>
+    <widget class="QLineEdit" name="lineEditName">
+     <property name="placeholderText">
+      <string>Enter your name</string>
+     </property>
+    </widget>
+   </item>
+
+   <item>
+    <widget class="QLabel" name="labelWishlist">
+     <property name="text">
+      <string>Your Wishlist:</string>
+     </property>
+    </widget>
+   </item>
+
+   <item>
+    <widget class="QTextEdit" name="textEditWishlist">
+     <property name="placeholderText">
+      <string>Describe what you'd like to receive</string>
+     </property>
+    </widget>
+   </item>
+
+   <item>
+    <widget class="QLabel" name="labelPrice">
+     <property name="font">
+      <font>
+       <family>Amore Christmas</family>
+       <pointsize>18</pointsize>
+       <italic>true</italic>
+      </font>
+     </property>
+     <property name="text">
+      <string>Price limit will be shown after connection</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+   </item>
+
+   <item>
+    <widget class="QPushButton" name="btnJoin">
+     <property name="minimumSize">
+      <size>
+       <width>0</width>
+       <height>60</height>
+      </size>
+     </property>
+     <property name="text">
+      <string>Join Event</string>
+     </property>
+    </widget>
+   </item>
+
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
+

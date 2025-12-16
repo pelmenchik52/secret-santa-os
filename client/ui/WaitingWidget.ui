@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>WaitingWidget</class>
+ <widget class="QWidget" name="WaitingWidget">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>550</width>
+    <height>400</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Waiting...</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QWidget#WaitingWidget {
+    background-image: url(/Users/a1/Desktop/fon.png);
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+QLabel {
+    color: white;
+    font-family: "Amore Christmas";
+    background-color: transparent;
+}
+
+QLabel#labelEventName {
+    color: #FFD700;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+QLabel#labelPrice {
+    color: white;
+    font-size: 24px;
+}
+
+QLabel#labelWaiting {
+    color: #87CEEB;
+    font-size: 26px;
+}</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <property name="spacing">
+    <number>35</number>
+   </property>
+   <property name="leftMargin">
+    <number>50</number>
+   </property>
+   <property name="topMargin">
+    <number>70</number>
+   </property>
+   <property name="rightMargin">
+    <number>50</number>
+   </property>
+   <property name="bottomMargin">
+    <number>70</number>
+   </property>
+   <item>
+    <widget class="QLabel" name="labelEventName">
+     <property name="font">
+      <font>
+       <family>Amore Christmas</family>
+       <pointsize>32</pointsize>
+       <bold>true</bold>
+      </font>
+     </property>
+     <property name="text">
+      <string>Welcome to: Christmas 2025</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLabel" name="labelPrice">
+     <property name="font">
+      <font>
+       <family>Amore Christmas</family>
+       <pointsize>24</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>Price Limit: $50</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <spacer name="verticalSpacer">
+     <property name="orientation">
+      <enum>Qt::Vertical</enum>
+     </property>
+     <property name="sizeHint" stdset="0">
+      <size>
+       <width>20</width>
+       <height>40</height>
+      </size>
+     </property>
+    </spacer>
+   </item>
+   <item>
+    <widget class="QLabel" name="labelWaiting">
+     <property name="font">
+      <font>
+       <family>Amore Christmas</family>
+       <pointsize>26</pointsize>
+       <italic>true</italic>
+      </font>
+     </property>
+     <property name="text">
+      <string>Waiting for admin to start shuffling...</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+     <property name="wordWrap">
+      <bool>true</bool>
+     </property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

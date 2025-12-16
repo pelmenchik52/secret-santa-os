@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>ResultsWidget</class>
+ <widget class="QWidget" name="ResultsWidget">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>700</width>
+    <height>550</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Shuffle Results</string>
+  </property>
+
+  <property name="styleSheet">
+   <string notr="true"><![CDATA[
+QWidget#ResultsWidget {
+    background-image: url(/Users/a1/Desktop/forResultsServwrTable.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+QLabel {
+    color: white;
+    font-family: "Amore Christmas";
+    background-color: transparent;
+}
+
+QLabel#label {
+    color: #FFD700;
+    font-size: 36px;
+    font-weight: bold;
+}
+
+QLabel#labelSuccess {
+    color: #90EE90;
+    font-size: 24px;
+}
+
+/* ===== ТАБЛИЦЯ ===== */
+QTableWidget#tableResults {
+    background-color: rgba(0, 0, 0, 150);
+    color: white;
+    font-family: "Berrys Christmas PERSONAL USE O";  /* <-- ШРИФТ ТЕКСТУ ТАБЛИЦІ */
+    font-size: 18px;
+    border: 3px solid #FFD700;
+    border-radius: 10px;
+    gridline-color: #FFD700;
+}
+QTableWidget#tableResults QHeaderView::section:vertical {
+    font-family: "Amore Christmas";
+    font-size: 18px;
+}
+
+/* фон "порожньої" частини таблиці */
+QTableWidget#tableResults::viewport {
+    background-color: rgba(0, 0, 0, 150);
+}
+
+QTableWidget#tableResults::item {
+    padding: 8px;
+    color: white;
+    font-family: "Berrys Christmas PERSONAL USE O";  /* <-- надійно для item */
+}
+
+/* alternate рядки */
+QTableWidget#tableResults::item:alternate {
+    background-color: rgba(255, 215, 0, 50);
+}
+
+/* Важливо: фон самого header view (включно з сірою зоною під номерами) */
+QTableWidget#tableResults QHeaderView {
+    background-color: rgba(255, 215, 0, 200);
+}
+
+/* верхній лівий кут */
+QTableWidget#tableResults QTableCornerButton::section {
+    background-color: rgba(255, 215, 0, 200);
+    border: 2px solid #FFD700;
+}
+
+/* хедери лишаємо як було (Amore) */
+QTableWidget#tableResults QHeaderView::section {
+    background-color: rgba(255, 215, 0, 200);
+    color: #000;
+    font-family: "Amore Christmas";
+    font-size: 20px;
+    font-weight: bold;
+    padding: 10px;
+    border: 2px solid #FFD700;
+}
+
+QPushButton {
+    background-color: rgba(255, 215, 0, 220);
+    border: 3px solid #FFD700;
+    border-radius: 15px;
+    padding: 15px;
+    color: white;
+    font-family: "Amore Christmas";
+    font-size: 24px;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: rgba(255, 165, 0, 240);
+}
+
+QPushButton:pressed {
+    background-color: rgba(218, 165, 32, 255);
+}
+   ]]></string>
+  </property>
+
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <property name="spacing">
+    <number>20</number>
+   </property>
+   <property name="leftMargin">
+    <number>30</number>
+   </property>
+   <property name="topMargin">
+    <number>30</number>
+   </property>
+   <property name="rightMargin">
+    <number>30</number>
+   </property>
+   <property name="bottomMargin">
+    <number>30</number>
+   </property>
+
+   <item>
+    <widget class="QLabel" name="label">
+     <property name="font">
+      <font>
+       <family>Amore Christmas</family>
+       <pointsize>36</pointsize>
+       <bold>true</bold>
+      </font>
+     </property>
+     <property name="text">
+      <string>Shuffle Results</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+   </item>
+
+   <item>
+    <widget class="QLabel" name="labelSuccess">
+     <property name="font">
+      <font>
+       <family>Amore Christmas</family>
+       <pointsize>24</pointsize>
+       <italic>true</italic>
+      </font>
+     </property>
+     <property name="text">
+      <string>Shuffling completed successfully!</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+   </item>
+
+   <item>
+    <widget class="QTableWidget" name="tableResults">
+     <property name="alternatingRowColors">
+      <bool>true</bool>
+     </property>
+    </widget>
+   </item>
+
+   <item>
+    <widget class="QPushButton" name="btnSaveLog">
+     <property name="minimumSize">
+      <size>
+       <width>0</width>
+       <height>60</height>
+      </size>
+     </property>
+     <property name="text">
+      <string>Save Logs to File</string>
+     </property>
+    </widget>
+   </item>
+
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

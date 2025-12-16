@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>ParticipantsWidget</class>
+ <widget class="QWidget" name="ParticipantsWidget">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>700</width>
+    <height>550</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Participants</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">
+QWidget#ParticipantsWidget {
+    background-image: url(/Users/a1/Desktop/fonForFirstServerTable.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Весь звичайний текст -> Berrys */
+QLabel {
+    color: white;
+    font-family: &quot;Berrys Christmas PERSONAL USE O&quot;;
+    background-color: transparent;
+}
+
+/* ЖОВТИЙ заголовок (без цифр) -> Amore */
+QLabel#labelEventName {
+    color: #FFD700;
+    font-family: &quot;Amore Christmas&quot;;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+/* Рядки з цифрами -> Amore + жовтий */
+QLabel#labelPrice, QLabel#labelCount {
+    color: #FFD700;
+    font-family: &quot;Amore Christmas&quot;;
+    font-size: 22px;
+}
+
+/* Таблиця: залишаємо Arial (щоб цифри/тексти норм) */
+QTableWidget {
+    background-color: transparent;
+    color: white;
+    font-family: &quot;Arial&quot;;
+    font-size: 18px;
+    border: 3px solid #FFD700;
+    border-radius: 10px;
+    gridline-color: #FFD700;
+}
+
+QTableWidget::viewport {
+    background-color: transparent;
+}
+
+QTableWidget::item {
+    padding: 8px;
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+QTableWidget::item:alternate {
+    background-color: rgba(255, 215, 0, 0.3);
+}
+
+QTableWidget QTableCornerButton::section {
+    background-color: rgba(255, 215, 0, 200);
+    border: 2px solid #FFD700;
+}
+
+/* фон самого header view (включно з пустою зоною під цифрами) */
+QTableWidget QHeaderView {
+    background-color: rgba(255, 215, 0, 200);
+}
+
+QHeaderView::section {
+    background-color: rgba(255, 215, 0, 200);
+    color: #000;
+    font-family: &quot;Amore Christmas&quot;;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 10px;
+    border: 2px solid #FFD700;
+}
+
+QHeaderView::section:vertical {
+    background-color: rgba(255, 215, 0, 200);
+    color: #000;
+    font-family: &quot;Arial&quot;;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 10px;
+    border: 2px solid #FFD700;
+}
+
+QScrollBar:vertical {
+    background-color: rgba(0, 0, 0, 100);
+    width: 15px;
+    border: 2px solid #FFD700;
+    border-radius: 7px;
+}
+
+QScrollBar::handle:vertical {
+    background-color: rgba(255, 215, 0, 200);
+    border-radius: 5px;
+    min-height: 20px;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0px;
+}
+
+/* Кнопка -> Berrys */
+QPushButton {
+    background-color: rgba(255, 215, 0, 220);
+    border: 3px solid #FFD700;
+    border-radius: 15px;
+    padding: 15px;
+    color: white;
+    font-family: &quot;Berrys Christmas PERSONAL USE O&quot;;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: rgba(255, 165, 0, 240);
+}
+
+QPushButton:pressed {
+    background-color: rgba(218, 165, 32, 255);
+}
+   </string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <property name="spacing">
+    <number>20</number>
+   </property>
+   <property name="leftMargin">
+    <number>30</number>
+   </property>
+   <property name="topMargin">
+    <number>30</number>
+   </property>
+   <property name="rightMargin">
+    <number>30</number>
+   </property>
+   <property name="bottomMargin">
+    <number>30</number>
+   </property>
+   <item>
+    <widget class="QLabel" name="labelEventName">
+     <property name="font">
+      <font>
+       <family>Amore Christmas</family>
+       <pointsize>-1</pointsize>
+       <bold>true</bold>
+      </font>
+     </property>
+     <property name="text">
+      <string>Event: Christmas 2025</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignmentFlag::AlignCenter</set>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLabel" name="labelPrice">
+     <property name="font">
+      <font>
+       <family>Amore Christmas</family>
+       <pointsize>-1</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>Price Limit: $50</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignmentFlag::AlignCenter</set>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLabel" name="labelCount">
+     <property name="font">
+      <font>
+       <family>Amore Christmas</family>
+       <pointsize>-1</pointsize>
+       <italic>true</italic>
+      </font>
+     </property>
+     <property name="text">
+      <string>Participants: 0</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignmentFlag::AlignCenter</set>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QTableWidget" name="tableWidget">
+     <property name="alternatingRowColors">
+      <bool>true</bool>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QPushButton" name="btnShuffle">
+     <property name="minimumSize">
+      <size>
+       <width>0</width>
+       <height>60</height>
+      </size>
+     </property>
+     <property name="text">
+      <string>Start Shuffling</string>
+     </property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
